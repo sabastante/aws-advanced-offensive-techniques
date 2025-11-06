@@ -92,6 +92,5 @@ Turning raw telemetry (CloudTrail, VPC Flow, RDS/Mongo audit, GuardDuty, custom 
 
 ## Contact & Booking
 
-For private training, consulting engagements, or conference workshops:
-
+Email: sabastante@solidaritylabs.io
 
